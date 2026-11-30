@@ -30,10 +30,10 @@
     "@pixelbreak/policy-engine": "workspace:*",
     "@pixelbreak/visual-diff": "workspace:*",
     "commander": "^13.1.0",
-    "playwright": "^1.65.0"
+    "playwright": "^1.65.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "typescript": "^5.7.2",
     "vitest": "^2.1.8"
   }
